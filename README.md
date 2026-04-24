@@ -27,7 +27,7 @@
 
 - 🔗 **Task Manager (Full Stack Project)**  
   React + Node.js + PostgreSQL with authentication  
-  👉 [https://vercel.com/itzmeharshs-projects/task-manager ](https://task-manager-vert-psi.vercel.app/)
+  👉 https://task-manager-vert-psi.vercel.app
 
 - 🤖 **HIVON-BLOGS (Full Stack Project)**  
   Hivon Blogs is a full-stack blogging platform designed to provide a smooth and intuitive content creation experience. Users can create, edit, and explore blogs with a modern UI, fast performance, and structured backend. The application focuses on clean design, scalability, and efficient API handling.
@@ -35,7 +35,7 @@
 
 - 📱 **MALL DECK (Frontend Project)**  
   Mall Deck is a modern web application designed to present products or mall listings in a structured and visually engaging way. It focuses on clean UI, smooth navigation, and efficient data display to enhance user browsing experience.  
-  👉 https://mall-deck-theta.vercel.app/
+  👉 https://mall-deck-theta.vercel.app
 ---
 
 ### 📊 GitHub Stats
